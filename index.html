@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Path Finder</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎯 Smart Career Path Finder</h1>
+            <p>Discover your perfect career journey!</p>
+        </header>
+
+        <div class="app-container">
+            <!-- Step 1: User Information -->
+            <div id="step1" class="step active">
+                <h2>Step 1: Tell Us About Yourself</h2>
+                <div class="form-group">
+                    <label for="userName">Your Name:</label>
+                    <input type="text" id="userName" placeholder="Enter your name">
+                </div>
+                
+                <div class="form-group">
+                    <label for="interests">Your Interests:</label>
+                    <input type="text" id="interests" placeholder="e.g., technology, art, science, helping people">
+                </div>
+                
+                <div class="form-group">
+                    <label for="skills">Your Skills:</label>
+                    <input type="text" id="skills" placeholder="e.g., programming, drawing, communication">
+                </div>
+                
+                <div class="form-group">
+                    <label for="education">Education Level:</label>
+                    <select id="education">
+                        <option value="">Select your education</option>
+                        <option value="highschool">High School</option>
+                        <option value="bachelors">Bachelor's Degree</option>
+                        <option value="masters">Master's Degree</option>
+                        <option value="phd">PhD</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="experience">Experience Level:</label>
+                    <select id="experience">
+                        <option value="">Select your experience</option>
+                        <option value="beginner">Beginner (0-2 years)</option>
+                        <option value="intermediate">Intermediate (2-5 years)</option>
+                        <option value="experienced">Experienced (5+ years)</option>
+                    </select>
+                </div>
+                
+                <button onclick="nextStep(2)">Find My Career Path →</button>
+            </div>
+
+            <!-- Step 2: Career Recommendations -->
+            <div id="step2" class="step">
+                <h2>Step 2: Your Career Matches</h2>
+                <div id="careerResults" class="career-results">
+                    <!-- Career cards will be loaded here -->
+                </div>
+                <button onclick="previousStep(1)">← Go Back</button>
+            </div>
+
+            <!-- Step 3: Career Details -->
+            <div id="step3" class="step">
+                <h2 id="careerTitle">Career Details</h2>
+                <div id="careerDetails" class="career-details">
+                    <!-- Career details will be loaded here -->
+                </div>
+                <button onclick="previousStep(2)">← Back to Results</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
